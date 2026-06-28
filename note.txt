@@ -1,0 +1,12 @@
+Website(2)
+
+1.Static Website -> Desgin Only
+2.Dynamic Website -> database တွေနဲ့ အလုပ်လုပ်တာ
+
+position
+
+ui/ux
+frontend developer
+backend developer
+mobile app developer
+devops
